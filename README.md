@@ -16,9 +16,11 @@ The project combines sensor acquisition, interrupt-driven input handling, UART t
 
 ## Project Demonstration
 
-[![Watch Project Demo](docs/images/demo_thumbnail.jpg)](https://drive.google.com/file/d/1BJL551e-qX33L6ogTNOUG4cHyMABF9HH/view?usp=drive_link)
+![Project Demonstration](docs/images/demo_thumbnail.jpg)
 
-*Click the thumbnail to watch the full project demonstration (3 min 27 sec).*
+[▶ Watch the full project demonstration (3 min 27 sec)](https://drive.google.com/file/d/1BJL551e-qX33L6ogTNOUG4cHyMABF9HH/view)
+
+*Video hosted on Google Drive.*
 
 ## Hardware and software
 
