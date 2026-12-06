@@ -1,4 +1,4 @@
-<img width="1354" height="145" alt="image" src="https://github.com/user-attachments/assets/e696757e-fd26-43d0-a091-607e7eabac61" /># The Last of EE2028
+# The Last Of EE2028
 
 An interactive drone-survival system developed for **NUS EE2028 – Microcontroller Programming and Interfacing**. The firmware runs on the **B-L4S5I-IOT01A** discovery board, based on the **STM32L4S5VITx / Cortex-M4** microcontroller.
 
