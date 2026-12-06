@@ -14,6 +14,53 @@ The project combines sensor acquisition, interrupt-driven input handling, UART t
 - **Laser-gun mechanic:** button actions charge energy and fire when the energy threshold is reached.
 - **Status feedback:** UART1 prints telemetry and state messages; the OLED displays the current mode and game status; an LED indicates the current state.
 
+## Technical Implementation
+
+The system was implemented using modular C programming and STM32 HAL libraries, with hardware peripherals and interrupt-driven processes coordinating the gameplay logic.
+
+### 1. Interrupt-Driven Sensor Acquisition (I²C)
+
+- Configured the HTS221 temperature and humidity sensor to generate a Data Ready interrupt.
+- Used GPIO EXTI15 to detect when new sensor measurements are available.
+- Implemented non-blocking I²C memory reads using `HAL_I2C_Mem_Read_IT()`.
+- Used HAL I²C completion and error callbacks to handle asynchronous data transfers.
+- Applied factory calibration values to convert raw sensor readings into temperature and humidity measurements.
+
+### 2. GPIO External Interrupts (EXTI)
+
+- Implemented interrupt-driven USER pushbutton detection.
+- Used debouncing and timing logic to distinguish between single and double presses.
+- Double presses control transitions between standby and battle modes, while single presses activate the laser-gun charging mechanism.
+
+### 3. Sensor Processing and UART Telemetry
+
+- Integrated onboard accelerometer, magnetometer, gyroscope, pressure and HTS221 sensors using ST board-support drivers.
+- Defined threshold ranges for sensor measurements.
+- Used USART1 to transmit sensor readings, threshold violations and gameplay status messages.
+- Configured serial communication at 115200 baud, 8-N-1.
+
+### 4. ADC-Based Threat Detection and PWM
+
+- Used ADC1 to acquire analogue sound sensor readings.
+- Collected multiple ADC samples and evaluated signal variation for sound detection.
+- Combined analogue sound detection with digital IR sensor input to determine zombie threat levels.
+- Used TIM3 PWM output to generate different buzzer alert frequencies.
+
+### 5. State-Based Gameplay Logic
+
+- Implemented standby and battle operating modes.
+- Used accelerometer Z-axis readings to detect an upside-down drone orientation.
+- Triggered an attacked state and rescue countdown when the configured condition was detected.
+- Implemented laser energy charging and firing mechanics based on user button interactions.
+
+### 6. OLED and LED Status Feedback
+
+- Developed a custom OLED interface using I²C communication.
+- Displayed the current operating mode, laser energy and gameplay status.
+- Used LED blinking patterns to indicate standby, battle and attacked states.
+
+For further details, see the [Functional Overview](docs/FUNCTIONAL_OVERVIEW.md).
+
 ## System Architecture
 
 The firmware follows a modular structure, separating sensor acquisition, user input handling, drone state management and user feedback into individual C modules.
