@@ -14,6 +14,12 @@ The project combines sensor acquisition, interrupt-driven input handling, UART t
 - **Laser-gun mechanic:** button actions charge energy and fire when the energy threshold is reached.
 - **Status feedback:** UART1 prints telemetry and state messages; the OLED displays the current mode and game status; an LED indicates the current state.
 
+## Project Demonstration
+
+[![Watch Project Demo](docs/images/demo_thumbnail.jpg)](https://drive.google.com/file/d/1BJL551e-qX33L6ogTNOUG4cHyMABF9HH/view?usp=drive_link)
+
+*Click the thumbnail to watch the full project demonstration (3 min 27 sec).*
+
 ## Hardware and software
 
 | Item | Details |
@@ -60,12 +66,6 @@ docs/        Project notes and build guidance
 | `Core/Src/stm32l4xx_hal_msp.c` | HAL low-level peripheral support and MSP configuration. |
 
 Telemetry functions are implemented in `allsensors.c`; there is no separate `telemetry.c` in the supplied source archive.
-
-## Project Demonstration
-
-[![Watch Project Demo](docs/images/demo_thumbnail.png)](https://drive.google.com/file/d/1BJL551e-qX33L6ogTNOUG4cHyMABF9HH/view?usp=drive_link)
-
-*Click the thumbnail to watch the full demonstration.*
 
 ## Build and run
 
