@@ -90,3 +90,14 @@ The generated `Debug/` and `Release/` build outputs are intentionally excluded f
 ## Credits and third-party components
 
 This was developed as a collaborative EE2028 course project. Please retain the original ST/CMSIS/HAL/BSP copyright and licence notices in the vendor files under `Drivers/`. A repository-level open-source licence has not been added; confirm contributor ownership and course requirements before choosing one.
+
+## Contributors
+
+Developed collaboratively as part of **NUS EE2028 – Microcontroller Programming and Interfacing**.
+
+| Contributor | GitHub |
+|---|---|
+| Tan Shi Hui | [@shhhihuitan](https://github.com/shhhihuitan) |
+| Cindy Su Myat Tun | [@sunammii](https://github.com/sunammii) |
+
+This project was jointly designed, developed and integrated by both contributors as part of NUS EE2028.
