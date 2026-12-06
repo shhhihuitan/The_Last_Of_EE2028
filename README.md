@@ -94,6 +94,10 @@ For further details, see the [Functional Overview](docs/FUNCTIONAL_OVERVIEW.md).
 
 The project uses the board's onboard sensors and peripherals, together with the external Grove-style IR and sound inputs described in the source comments. Check the pin assignments in `Core/Src/` and the board documentation before wiring external modules.
 
+### Hardware Setup
+
+For board pin assignments, external sensor connections and peripheral configurations, refer to the [Hardware Setup Guide](docs/HARDWARE_SETUP.md).
+
 ## Source layout
 
 ```text
