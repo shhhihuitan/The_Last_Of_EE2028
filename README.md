@@ -14,6 +14,18 @@ The project combines sensor acquisition, interrupt-driven input handling, UART t
 - **Laser-gun mechanic:** button actions charge energy and fire when the energy threshold is reached.
 - **Status feedback:** UART1 prints telemetry and state messages; the OLED displays the current mode and game status; an LED indicates the current state.
 
+## System Architecture
+
+The firmware follows a modular structure, separating sensor acquisition, user input handling, drone state management and user feedback into individual C modules.
+
+### Drone State Flowchart
+
+The following flowchart illustrates the drone's state transitions and associated rescue logic.
+
+[View Drone State Flowchart (PDF)](docs/images/drone_flowchart-The_Last_Of_EE2028.pdf)
+
+For further details, see the [Functional Overview](docs/FUNCTIONAL_OVERVIEW.md).
+
 ## Project Demonstration
 
 ![Project Demonstration](docs/images/demo_thumbnail.jpg)
