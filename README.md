@@ -1,4 +1,4 @@
-# The Last of EE2028
+<img width="1354" height="145" alt="image" src="https://github.com/user-attachments/assets/e696757e-fd26-43d0-a091-607e7eabac61" /># The Last of EE2028
 
 An interactive drone-survival system developed for **NUS EE2028 – Microcontroller Programming and Interfacing**. The firmware runs on the **B-L4S5I-IOT01A** discovery board, based on the **STM32L4S5VITx / Cortex-M4** microcontroller.
 
@@ -60,6 +60,12 @@ docs/        Project notes and build guidance
 | `Core/Src/stm32l4xx_hal_msp.c` | HAL low-level peripheral support and MSP configuration. |
 
 Telemetry functions are implemented in `allsensors.c`; there is no separate `telemetry.c` in the supplied source archive.
+
+## Project Demonstration
+
+[![Watch Project Demo](docs/images/demo_thumbnail.png)](https://drive.google.com/file/d/1BJL551e-qX33L6ogTNOUG4cHyMABF9HH/view?usp=drive_link)
+
+*Click the thumbnail to watch the full demonstration.*
 
 ## Build and run
 
